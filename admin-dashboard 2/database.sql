@@ -1,0 +1,32 @@
+
+CREATE DATABASE admin_system2;
+
+USE admin_system2;
+
+CREATE TABLE users(
+id INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(50),
+email VARCHAR(100),
+password VARCHAR(255)
+);
+
+CREATE TABLE students(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+course VARCHAR(100)
+);
+
+CREATE TABLE payments(
+id INT AUTO_INCREMENT PRIMARY KEY,
+amount DECIMAL(10,2)
+);
+
+CREATE TABLE attendance(
+id INT AUTO_INCREMENT PRIMARY KEY,
+status VARCHAR(20)
+);
+
+CREATE TABLE notifications(
+id INT AUTO_INCREMENT PRIMARY KEY,
+message TEXT
+);
